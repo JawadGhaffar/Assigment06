@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Application Form</title>
+</head>
+<body>
+
+<form action="#" method="post">
+
+    <div>
+        <label for="first_name">FIRST NAME</label>
+        <input type="text" id="first_name" name="first_name" placeholder="(max 30 characters a-z and A-Z)">
+    </div>
+    
+    <div>
+        <label for="last_name">LAST NAME</label>
+        <input type="text" id="last_name" name="last_name" placeholder="(max 30 characters a-z and A-Z)">
+    </div>
+    
+    <div>
+        <label>DATE OF BIRTH</label>
+        <select name="dob_day">
+            <option value="">Day</option>
+            </select>
+        <select name="dob_month">
+            <option value="">Month</option>
+            </select>
+        <select name="dob_year">
+            <option value="">Year</option>
+            </select>
+    </div>
+    
+    <div>
+        <label for="email">EMAIL ID</label>
+        <input type="email" id="email" name="email">
+    </div>
+    
+    <div>
+        <label for="mobile">MOBILE NUMBER</label>
+        <input type="tel" id="mobile" name="mobile" placeholder="(10 digit number)">
+    </div>
+    
+    <div>
+        <label>GENDER</label>
+        <input type="radio" id="gender_male" name="gender" value="Male">
+        <label for="gender_male">Male</label>
+        <input type="radio" id="gender_female" name="gender" value="Female">
+        <label for="gender_female">Female</label>
+    </div>
+    
+    <div>
+        <label for="address">ADDRESS</label>
+        <textarea id="address" name="address"></textarea>
+    </div>
+    
+    <div>
+        <label for="city">CITY</label>
+        <input type="text" id="city" name="city" placeholder="(max 30 characters a-z and A-Z)">
+    </div>
+    
+    <div>
+        <label for="pin_code">PIN CODE</label>
+        <input type="text" id="pin_code" name="pin_code" placeholder="(6 digit number)">
+    </div>
+    
+    <div>
+        <label for="state">STATE</label>
+        <input type="text" id="state" name="state" placeholder="(max 30 characters a-z and A-Z)">
+    </div>
+    
+    <div>
+        <label for="country">COUNTRY</label>
+        <input type="text" id="country" name="country" value="India" readonly>
+    </div>
+
+    <div>
+        <label>HOBBIES</label>
+        <input type="checkbox" id="hobby_drawing" name="hobby_drawing">
+        <label for="hobby_drawing">Drawing</label>
+        <input type="checkbox" id="hobby_singing" name="hobby_singing">
+        <label for="hobby_singing">Singing</label>
+        <input type="checkbox" id="hobby_dancing" name="hobby_dancing">
+        <label for="hobby_dancing">Dancing</label>
+        <input type="checkbox" id="hobby_sketching" name="hobby_sketching">
+        <label for="hobby_sketching">Sketching</label>
+        <input type="checkbox" id="hobby_others" name="hobby_others">
+        <label for="hobby_others">Others</label>
+    </div>
+
+    <div>
+        <p>QUALIFICATION</p>
+        <table border="1"> <thead>
+                <tr>
+                    <th>Sl.No.</th>
+                    <th>Examination</th>
+                    <th>Board</th>
+                    <th>Percentage</th>
+                    <th>Year of Passing</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Class X</td>
+                    <td><input type="text" name="board_x"></td>
+                    <td><input type="text" name="percentage_x"></td>
+                    <td><input type="text" name="year_x"></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Class XII</td>
+                    <td><input type="text" name="board_xii"></td>
+                    <td><input type="text" name="percentage_xii"></td>
+                    <td><input type="text" name="year_xii"></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Graduation</td>
+                    <td><input type="text" name="board_grad"></td>
+                    <td><input type="text" name="percentage_grad"></td>
+                    <td><input type="text" name="year_grad"></td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Masters</td>
+                    <td><input type="text" name="board_master"></td>
+                    <td><input type="text" name="percentage_master"></td>
+                    <td><input type="text" name="year_master"></td>
+                </tr>
+                <tr>
+                    <td colspan="5">
+                        <small>(10 char max)</small> 
+                        <small>(upto 2 decimal)</small>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div>
+        <label>COURSES APPLIED FOR</label>
+        <input type="radio" id="course_bca" name="course_applied" value="BCA">
+        <label for="course_bca">BCA</label>
+        <input type="radio" id="course_bcom" name="course_applied" value="B.Com">
+        <label for="course_bcom">B.Com</label>
+        <input type="radio" id="course_bsc" name="course_applied" value="B.Sc">
+        <label for="course_bsc">B.Sc</label>
+        <input type="radio" id="course_ba" name="course_applied" value="B.A">
+        <label for="course_ba">B.A</label>
+    </div>
+
+    <div>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </div>
+
+</form>
+
+</body>
+</html>
